@@ -2,6 +2,5 @@ Need statement: Unkal lake in Hubballi is suffering from various pollution issue
 
 Unkal lake in Hubballi is suffering from various pollution issues. Unkal lake is filled with the organic wastes and plastic component,As a engineer we have to find a machine which can clean the lake.Machine should able to clean different types of wastages.It should float on the water.It can pick up trash close to one foot under the surface.It should contain GPS system which helps to trace the machine. It should able to sense the things near by it which prevents collision.
 
-|SL|COMPONENTS OR PARTS USED
-|ELECTRONICS|MECHATRONICS|MECHANISM|LINKS|
+|SL|COMPONENTS OR PARTS USED|MECHANISM|LINKS|
 |--|------------------------|---------|-----|
