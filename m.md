@@ -1,2 +1,0 @@
-|joj|iih|
-|hjg|huu|
