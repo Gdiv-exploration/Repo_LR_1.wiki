@@ -1,0 +1,1 @@
+Need statement: Unkal lake in Hubballi is suffering from various pollution issues. Hubballi-Dharawad municipal corporation is looking for a robot
