@@ -47,30 +47,32 @@
 |Collection of different wastes                     |       1   |******|1|2|
 |Easy to use |0|0|*****|0|
 
-## Rank the objectives in order of decreasing value of importance and the list is  
+Rank the objectives in order of decreasing value of importance and the list is  
 1 .Safety
 2. Collection of different types of wastes
 3. Easy to use
 
-## Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
 
 
 
-##  1.2 Identify constraints
+1.3 Identify constraints
+
+ 1.2 Identify constraints
 1. Machine should able to clean up to the depth of 1foot.
  2. Work with the help of minimum number of labours.			    		
 3. Cost efficient
 4. In 5min it should able to clean 10m2.
 							
-## Problem definition version 1.2
+Problem definition version 1.2
 Design a machine which is able to clean different types of wastes such as organic and plastics. Machine should able to clean up to the depth of 1 foot. It can able to clean with the help of minimum number of labours. It should be able to clean 10 m2   in   5 minutes. . It should not exceed Rs.5000.
 
-## 1.3 Identify functions
+1.3 Identify functions
 1. Remove the plants floating on the water.
 2. Sense the obstacles and take turn.
 3. Alert the user if there is problem in its operation.
 
-## Problem definition version1.3
+Problem definition version1.3
 Design	 a machine which can easily clean the lake by removing weed  from water. Machine should sense the obstacles  near by it, so that it can prevent the collision between machine and obstacles. . It is able to send signals if any fault in the machine.		
 
 
