@@ -27,18 +27,19 @@
 |4.Path of the machine is to be traced | Machine should contain GPS system in it|
 |5.It should not be harmful for the aquatic animals | Materials used should be non toxic and not much sharp ended tools|
 
-1.1 Identify client’s objectives
-Step 1: Prepare a list of design objectives
+
+## 1.1 Identify client’s objectives
+### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives| 
 |-------|-----------|
-|1.   |Machine should collect wastes like Plastic bottles, organic wastes .|
+|1.|Machine should collect wastes like Plastic bottles, organic wastes .|
 |2.|It should be easy to operate.|
 |3.|Less human interference.(can be operated by minimum number of operators)|
 |4.|Machine should have GPS system in it , which can help to trace the machine.|
 |5.|It should easy to dispose the wastes.|
 
-1.2 Prioritize the identified design objectives
-Priority among various objectives is set through a technique called Pair-wise Comparison Chart (pcc)
+## 1.2 Prioritize the identified design objectives
+### Priority among various objectives is set through a technique called Pair-wise Comparison Chart (pcc)
 
 |Objectives |Safety |Collection of different wastes |Easy to use |Score |
 |-----------|-------|-------------------------------|------------|------|
