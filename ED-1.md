@@ -1,8 +1,8 @@
-1.	Designers :Pradeep, Megha, Sahana, Vaibhav		 
-2.	Clients: Munciple corporation of  Hubballi Darawad
-3.	Users :Workers of  Municipal corporation of Hubli Dharwad
+1.	  ###  Designers :Pradeep, Megha, Sahana, Vaibhav		 
+2.	 ###  Clients: Munciple corporation of  Hubballi Darawad
+3.	###  Users :Workers of  Municipal corporation of Hubli Dharwad
 
-|Questions such as | This question helps the designer to|
+|### Questions such as | This question helps the designer to|
 |------------------|------------------------------------|
 |1. How do you want machine to disposal the wastes|     |
 |2.What kind of pollution in the lake should the machine clean?|
@@ -17,9 +17,9 @@
 |11.Do you want this machine to remove the plants?|
 
 
- Obtain the information through basic survey and customer interaction and arrive at requirements
+ ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
-|Observation and from Lit. survey|Requirements|
+|### Observation and from Lit. survey|Requirements|
 |--------------------------------|------------|
 |1.Based on the cost of other existing machines in the market| The machine cost should not exceed Rs.100000(The minimized model of machine's cost should not exceed Rs.5000)|
 |2.Machine should alert the user if any fault|Machine should added some sensors to detect the fault|
@@ -41,38 +41,37 @@
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various objectives is set through a technique called Pair-wise Comparison Chart (pcc)
 
-|Objectives |Safety |Collection of different wastes |Easy to use |Score |
+|### Objectives |Safety |Collection of different wastes |Easy to use |Score |
 |-----------|-------|-------------------------------|------------|------|
 |Safety     | ******|0                              |     1       |   1   |
 |Collection of different wastes                     |       1   |******|1|2|
 |Easy to use |0|0|*****|0|
 
-Rank the objectives in order of decreasing value of importance and the list is  
+### Rank the objectives in order of decreasing value of importance and the list is 
+ 
 1 .Safety
 2. Collection of different types of wastes
 3. Easy to use
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
 
 
 
-1.3 Identify constraints
-
- 1.2 Identify constraints
+### 1.2 Identify constraints
 1. Machine should able to clean up to the depth of 1foot.
  2. Work with the help of minimum number of labours.			    		
 3. Cost efficient
 4. In 5min it should able to clean 10m2.
 							
-Problem definition version 1.2
+### Problem definition version 1.2
 Design a machine which is able to clean different types of wastes such as organic and plastics. Machine should able to clean up to the depth of 1 foot. It can able to clean with the help of minimum number of labours. It should be able to clean 10 m2   in   5 minutes. . It should not exceed Rs.5000.
 
-1.3 Identify functions
+## 1.3 Identify functions
 1. Remove the plants floating on the water.
 2. Sense the obstacles and take turn.
 3. Alert the user if there is problem in its operation.
 
-Problem definition version1.3
+### Problem definition version1.3
 Design	 a machine which can easily clean the lake by removing weed  from water. Machine should sense the obstacles  near by it, so that it can prevent the collision between machine and obstacles. . It is able to send signals if any fault in the machine.		
 
 
