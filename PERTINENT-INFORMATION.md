@@ -77,3 +77,8 @@ Page No.		: 1689 to 1691
 
 ![](https://user-images.githubusercontent.com/42727013/45919704-5dfdb200-beb7-11e8-8de6-4ec4649c1fbc.png)
 
+![](https://user-images.githubusercontent.com/42727013/45919761-3ce99100-beb8-11e8-837b-e0c0be46d201.png)
+
+
+     Figure 8:Garbage remover
+
