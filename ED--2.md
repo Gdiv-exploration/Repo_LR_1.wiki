@@ -1,0 +1,11 @@
+
+# Phase2: Conceptual Design
+## List of identified functions
+1.Remove the plants floating on the water.
+
+2.Sense the obstracle and take turn.
+
+3.Alert  the user when there is  problem in it’s operation.
+
+4.Dispose the wastes that are collected.
+
