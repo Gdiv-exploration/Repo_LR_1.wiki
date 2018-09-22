@@ -4,4 +4,7 @@ Unkal lake in Hubballi is suffering from various pollution issues. Unkal lake is
 
 |SL|COMPONENTS OR PARTS USED|MECHANISM|LINKS|
 |--|------------------------|---------|-----|
-|1.|Motors|power supply|
+|1.|Motors|power supply|[1]|
+|2.|Belt|lifting of westages|[2]|
+|3.|Wheels|for moment of machine|[3]|
+|4.|staring and gear|for controlling of machine|[4]|
