@@ -49,11 +49,11 @@ Page No.		: 1689 to 1691
 
 |PRODUCT NAME|FUNCTIONS|COST|DIMENSIONS|MECHANISMS INVOLVED|MATERIALS REQUIRED|WHAT MACHINE CANNOT DO|REFERENCE|
 |------------|---------|----|----------|-------------------|------------------|----------------------|---------|
-|1.Weed cutter|It cut and collects the weed presentin water|Rs.1,50,000|Information not available|It cuts and collects the weed by sharp edges of the belt|*Belts*motors*battery*wheels*gears|It cannot recognize plastic and organic materals|[1]|
-|2.River cleaning machine| It is used to clean the aquatic weed water hyacinth floating garbage etc|Rs.10,000,000|*Total length-12.8m*total width-4.0m*total depth-3.8m|It collects the waste through belt|*hydraulic lift*belt*motor*waste collecting collect box| It cannot works on sensors|[2]|
-|3.Lakemaid| It sits on top of the water and effectively removes pond and lake weeds and removes the muck and silt|Rs.128,180|12feet length| It effectively removes by dragging weed -removing rakes across the lake bottom|*rakes*battery*floating drones| It cannot collect the waste present above the water|[3]|
+|1.Weed cutter|It cut and collects the weed presentin water|Rs.1,50,000|Information not available|It cuts and collects the weed by sharp edges of the belt| Belts, motors,battery, wheels,gears|It cannot recognize plastic and organic materials|[1]|
+|2.River cleaning machine| It is used to clean the aquatic weed water hyacinth floating garbage etc|Rs.10,000,000|*Total length-12.8m,total width-4.0m,total depth-3.8m|It collects the waste through belt|hydraulic lift,belt,motor,waste collecting collect box| It cannot works on sensors|[2]|
+|3.Lakemaid| It sits on top of the water and effectively removes pond and lake weeds and removes the muck and silt|Rs.128,180|12feet length| It effectively removes by dragging weed -removing rakes across the lake bottom| rakes, battery,floating drones| It cannot collect the waste present above the water|[3]|
 |4.Garbage remover from water| It automatically put the entire garbage collected by belt another belt that carries this to the river bank|Rs.22,000|   |It works on river flow and pick the garbage from the river using a chain operated belt drive automatically| Belts| It cannot move across water it is fixed at point|[4]|
-|5.Skimmer boat| It collects large amount of waste compare to all machines| One million|*50feet long*13feet wide * 13tons weight| It collects the waste through its large arm by hydraulic lift| *large belts*large hydraulic lifts|machine cannot recognize waste and plastic waste|[5]|
+|5.Skimmer boat| It collects large amount of waste compare to all machines| One million|*50feet long*13feet wide * 13tons weight| It collects the waste through its large arm by hydraulic lift| large belts,large hydraulic lifts|machine cannot recognize waste and plastic waste|[5]|
 
 # *Reference
 
