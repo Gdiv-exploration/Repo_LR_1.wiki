@@ -9,3 +9,4 @@
 
 4.Dispose the wastes that are collected.
 
+![](https://github.com/Gdiv-exploration/Repo_LR_1/files/2407674/BLACK.BOX.docx)
