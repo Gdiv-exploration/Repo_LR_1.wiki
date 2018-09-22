@@ -1,0 +1,60 @@
+1.	Designers :Pradeep, Megha, Sahana, Vaibhav		 
+2.	Clients: Munciple corporation of  Hubballi Darawad
+3.	Users :Workers of  Municipal corporation of Hubli Dharwad
+
+|Questions such as | This question helps the designer to|
+|------------------|------------------------------------|
+|1. How do you want machine to disposal the wastes|     |
+|2.What kind of pollution in the lake should the machine clean?|
+|3. Do you want machine to send signals, if any fault?| Establish clients objectives|
+|4.Whether the machine should clean the lake daily or weekly or monthly?|
+|5.Do you want to trace the machine?|
+|6.How much space can you provide for this machine?|
+|7.For how much depth in water the machine is able to clean?|Identify constrains|
+|8.How many workers are needed to clean?|
+|9.What measurement in the lake you expect to done by this machine?|
+|10.Do want this machine to sense the obstacle to control itself?|Establish functions|
+|11.Do you want this machine to remove the plants?|
+
+
+ Obtain the information through basic survey and customer interaction and arrive at requirements
+
+|Observation and from Lit. survey|Requirements|
+|--------------------------------|------------|
+|1.Based on the cost of other existing machines in the market| The machine cost should not exceed Rs.100000(The minimized model of machine's cost should not exceed Rs.5000)|
+|2.Machine should alert the user if any fault|Machine should added some sensors to detect the fault|
+|3.Machine should clean different types of wastes| Machine should be constructed in such a way that, it can able to collect different types of wastages|
+|4.Path of the machine is to be traced | Machine should contain GPS system in it|
+|5.It should not be harmful for the aquatic animals | Materials used should be non toxic and not much sharp ended tools|
+
+1.1 Identify client’s objectives
+Step 1: Prepare a list of design objectives
+|Sl. no.| Objectives| 
+|-------|-----------|
+|1.   |Machine should collect wastes like Plastic bottles, organic wastes .|
+|2.|It should be easy to operate.|
+|3.|Less human interference.(can be operated by minimum number of operators)|
+|4.|Machine should have GPS system in it , which can help to trace the machine.|
+|5.|It should easy to dispose the wastes.|
+
+1.2 Prioritize the identified design objectives
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (pcc)
+
+|Objectives |Safety |Collection of different wastes |Easy to use |Score |
+|-----------|-------|-------------------------------|------------|------|
+|Safety     | ******|0                              |     1       |   1   |
+|Collection of different wastes                     |       1   |******|1|2|
+|Easy to use |0|0|*****|0|
+
+
+
+
+
+
+
+
+
+
+
+
+
