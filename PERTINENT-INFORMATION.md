@@ -11,7 +11,7 @@ Unkal lake in Hubballi is suffering from various pollution issues. Unkal lake is
 
 [1]https://www.google.co.in/url?sa=t&sours=web&rct=j&url=http://www.mind.ilstu.edu/curriclum/mrdical_robotics/partics_of_robots.php&ved.
 
-[2]https://www.google.co.in/url?sa=t&source=web &rct=j&url=http://www.bluebird-electronic.net/oceanography/Ocean_Plastic_International_Rescue/rever_Trash_Skimmes_Skipswhaterways_Clining_Wor_Boats.hmt&ved
+[2]https://www.google.co.in/url?sa=t&source=web&rct=j&url=http://www.bluebird-electronic.net/oceanography/Ocean_Plastic_International_Rescue/rever_Trash_Skimmes_Skipswhaterways_Clining_Wor_Boats.hmt&ved
 
 [3]https://goo.gl/images/7Df1Ga
 
@@ -66,3 +66,8 @@ Page No.		: 1689 to 1691
 4] http://melodyprojects.com/b-tech-m-tech-projects/mech-206-river-cleaning-mechanism
 
 [5] https://wtop.com/dc/2017/05/dcs-new-skimmer-boats-aim-clean-rivers/
+
+
+# Product photos
+
+
