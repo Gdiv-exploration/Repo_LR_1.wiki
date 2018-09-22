@@ -19,3 +19,30 @@ Unkal lake in Hubballi is suffering from various pollution issues. Unkal lake is
 
 
 ![](https://user-images.githubusercontent.com/42727013/45916692-fd0ab580-be87-11e8-9857-c2efb6a4ebb9.png)
+
+## References:
+### Example 1: Book,
+
+[1]Author name:  Sheikh MdshahidMdRefique, Dr . Akash Langde
+
+[2]Source Title : IJSART
+
+[3]Volume and Issue: Volume.3 , issue 11
+
+[4]Publication date: November 2017
+
+[5]Page No.: 8 to 17 
+
+### Example 2: Journal
+
+Author name:   Pankaj Singh Sirohi, Rahul Dev, ShubhamGautam, Vinay                                           Kumar  ,Singh  , Saroj Kumar
+
+Year of publishing:    2017
+
+Tittle of the project: Advance River Cleaner
+
+Tittle of the journal: Imperial Journal of  Interdisciplinary Research(IJIR)
+
+Page No.		: 1689 to 1691
+
+
