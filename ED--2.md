@@ -1,4 +1,4 @@
-
+![]([BLACK  BOX.docx](https://github.com/Gdiv-exploration/Repo_LR_1/files/2407674/BLACK.BOX.docx))
 # Phase2: Conceptual Design
 ## List of identified functions
 1.Remove the plants floating on the water.
