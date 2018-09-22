@@ -17,5 +17,4 @@ Unkal lake in Hubballi is suffering from various pollution issues. Unkal lake is
 
 [4]https://www.overtons.com
 
- 
 
