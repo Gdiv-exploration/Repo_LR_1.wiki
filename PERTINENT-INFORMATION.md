@@ -9,3 +9,12 @@ Unkal lake in Hubballi is suffering from various pollution issues. Unkal lake is
 |3.|Wheels|for moment of machine|[3]|
 |4.|staring and gear|for controlling of machine|[4]|
 
+[1]https://www.google.co.in/url?sa=t&sours=web&rct=j&url=http://www.mind.ilstu.edu/curriclum/mrdical_robotics/partics_of_robots.php&ved.
+
+[2]https://www.google.co.in/url?sa=t&source=web &rct=j&url=http://www.bluebird-electronic.net/oceanography/Ocean_Plastic_International_Rescue/rever_Trash_Skimmes_Skipswhaterways_Clining_Wor_Boats.hmt&ved
+
+[3]https://goo.gl/images/7Df1Ga
+
+[4]https://www.overtons.com
+
+
