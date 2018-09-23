@@ -24,8 +24,8 @@
 |2.Collects data given by user|
 |3.Collects the wastage|
 
-|## Function 2|
-|-------------|
+|##Function 2|
+|------------|
 |1.Sense the obstacles|
 |2.Alert the user|
 |3.Take turn
