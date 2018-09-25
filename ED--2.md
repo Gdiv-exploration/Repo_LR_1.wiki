@@ -95,7 +95,6 @@
 |- Score|	-1|     |		-8|	-15|
 |Total|	17	|0	|-8|	-8|
 
-Write the glass box representation of the system in terms of functional blocks (represent material,energy and data interaction different colours)
 
 
 Justifications:
