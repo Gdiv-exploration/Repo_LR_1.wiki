@@ -45,6 +45,8 @@
 
 ![](https://user-images.githubusercontent.com/42727013/45920483-0284f180-bec2-11e8-8b59-327b2a5e0b42.png)
 
+https://user-images.githubusercontent.com/42727013/46034307-f09f8a80-c11d-11e8-8a82-a93150ba64d0.png
+
 
 
 ## 6.1 Assign weightage to each of the objectives
