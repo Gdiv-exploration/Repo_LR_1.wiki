@@ -71,11 +71,6 @@
 
 Write the glass box representation of the system in terms of functional blocks (represent material,energy and data interaction different colours)
 
-|GLOSS BOX                                                                                                        |
-|-----------------------------------------------------------------------------------------------------------------|
-|Input data------->Collects data------->Collects Wastage------>>>>>FUNCTION 1 Remove the plants from water surface|
-|Sense the obstracle----->Alert the user------->Take turn-------->>>>>FUNCTION 2 Sense the obstracle and take turn|
-|collects wastes------>Dispose the wastes------------>>>>>FUNCTION 3 Dispose  the wastes|
 
 Justifications:
 
