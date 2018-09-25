@@ -45,6 +45,8 @@
 
 ![](https://user-images.githubusercontent.com/42727013/45920483-0284f180-bec2-11e8-8b59-327b2a5e0b42.png)
 
+## 2.3 Write the glass box representation of the system in terms of functional blocks 
+
 ![](https://user-images.githubusercontent.com/42727013/46034307-f09f8a80-c11d-11e8-8a82-a93150ba64d0.png)
 
 
