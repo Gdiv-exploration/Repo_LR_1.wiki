@@ -45,6 +45,8 @@
 
 ![](https://user-images.githubusercontent.com/42727013/45920483-0284f180-bec2-11e8-8b59-327b2a5e0b42.png)
 
+![](https://user-images.githubusercontent.com/42727013/46031710-445aa580-c117-11e8-961c-d9355be8e352.png)
+
 
 2.## Task 2.6 Concept selection
 
