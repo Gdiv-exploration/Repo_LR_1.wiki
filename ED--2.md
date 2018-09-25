@@ -45,10 +45,6 @@
 
 ![](https://user-images.githubusercontent.com/42727013/45920483-0284f180-bec2-11e8-8b59-327b2a5e0b42.png)
 
-## 2.3 Write the glass box representation of the system in terms of functional blocks 
-
-![](https://user-images.githubusercontent.com/42727013/46031710-445aa580-c117-11e8-961c-d9355be8e352.png)
-
 
 2.## Task 2.6 Concept selection
 
@@ -82,6 +78,30 @@ Write the glass box representation of the system in terms of functional blocks (
 |Sense the obstracle----->Alert the user------->Take turn-------->>>>>FUNCTION 2 Sense the obstracle and take turn|
 |collects wastes------>Dispose the wastes------------>>>>>FUNCTION 3 Dispose  the wastes|
 
+Justifications:
+
+|Design Idea NO |Objective |Score given |Justifications |
+|---------------|----------|------------|---------------|
+|1|Safety |3| The machine safe for aquatic animals because it flots on the water|
+|1|Easy to use |8| The machine can be operated by a single person|
+|1|Collects different types of waste |5| The machine collects different types of wastes like plastics,organic materials|
+|1|Use of standard parts |2| The machine has more standard parts for the safety of machine|
+|1|Cost |-1| The machine is least cost as compaired to other machines|
+|2|Safety |Datum| The machine is not cause harm to aquatic animals |
+|2|Easy to use |Datum| The machine can be operated by minimum number of workers then compaired to other machine|
+|2|Collects different types of wastes |Datum| The machine collects minimum wastes in the lake|
+|2|Use of standred parts |Datum| The machine is made of some standred parts|
+|2|Cost |Datum| The machine is an average cost as compaired to other machine|
+|3|Safety |-3| The machine collects fish present in the lake while collecting the wastes|
+|3|Easy to use |-4| The machine required more number of workers to operate|
+|3|Collects different types of wastes |0| The machine collects some differents types of wastes like plastics,organic material|
+|3|Use of standred parts |0| The machine has some standred parts with it|
+|3|Cost |-1| The machine has more cost then that of other machines|
+|4|Safety |3| The machine alerts the user by giving signals when any aquatic animal is entering into the collector|
+|4|Easy to use |-8| The machine required more number of workers as compaired to other machines|
+|4|Collects different types of wastes |-5| The machine collects only some different types of wastes|
+|4|Use of standred parts |4| The machine has more standred parts then that of other machines|
+|4|Cost |-2| The machine has more cost because it has more standred parts|
 
 
 
