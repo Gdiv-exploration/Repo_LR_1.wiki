@@ -49,6 +49,13 @@
 
 ![](https://user-images.githubusercontent.com/42727013/46034307-f09f8a80-c11d-11e8-8a82-a93150ba64d0.png)
 
+## Task 2.5 Ideate the solutions for the defined problem definition 
+
+## Concept 1
+
+
+
+
 
 
 ## 6.1 Assign weightage to each of the objectives
