@@ -97,7 +97,6 @@
 
 
 
-Justifications:
 
 |Design Idea NO |Objective |Score given |Justifications |
 |---------------|----------|------------|---------------|
