@@ -49,6 +49,13 @@
 
 ![](https://user-images.githubusercontent.com/42727013/46034307-f09f8a80-c11d-11e8-8a82-a93150ba64d0.png)
 
+|Function|Mean1|Mean2|Mean3|
+|--------|-----|-----|-----|
+|1.Collect|Belt|Arm|Net|
+|2.Sense|IR sensor| Ultrasonic | X-Ray|
+|3.Alert|LED|Sound|Messege|
+|4.Dispose|Mannual|Belt|Collecting chamber|
+
 ## Task 2.5 Ideate the solutions for the defined problem definition 
 
 ## Concept 1
@@ -82,6 +89,7 @@
 |Collection of different typeof wastes|	5|
 |Use of standerd parts|	2|
  |Cost	|1|
+
 
 ## 2.6.2PUGH Chart
 |### Objectives|	Design Idea 1|	Design Idea 2|	Design Idea 3|	Design Idea 4|
