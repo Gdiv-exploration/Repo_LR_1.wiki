@@ -47,7 +47,7 @@
 
 ## 2.3 Write the glass box representation of the system in terms of functional blocks 
 
-![](https://user-images.githubusercontent.com/42727013/46034307-f09f8a80-c11d-11e8-8a82-a93150ba64d0.png)
+
 
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
