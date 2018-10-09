@@ -3,7 +3,7 @@
 ## List of identified functions
 1.Remove the plants floating on the water.
 
-2.Sense the obstracle and take turn.
+2.Sense the obstracle and take the turn.
 
 3.Alert  the user when there is  problem in it’s operation.
 
