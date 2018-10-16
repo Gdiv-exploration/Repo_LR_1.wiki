@@ -3,3 +3,7 @@
 
 
 ****![](https://user-images.githubusercontent.com/42884257/47009422-14bd1d00-d15a-11e8-897b-478ab22bfa5e.png)
+
+
+# COMPONENT HIERARCHY:
+![](https://user-images.githubusercontent.com/42742419/47030722-e6583580-d18b-11e8-9f97-f730cab0aa68.PNG)
