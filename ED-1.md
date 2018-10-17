@@ -53,7 +53,10 @@
 2. Collection of different types of wastes
 3. Easy to use
 
-### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+
+###  Problem definition version1.1
+Design a machine which can collects the wastes like plastic , organic matter which present on the surface of the water. Machine should made up of nontoxic materials so it can be safe for aquatic animals.
 
 
 
