@@ -67,7 +67,7 @@ Design a machine which can collects the wastes like plastic , organic matter whi
 4. In 5min it should able to clean 10m2.
 							
 ### Problem definition version 1.2
-Design a machine which is able to clean different types of wastes such as organic and plastics. Machine should able to clean up to the depth of 1 foot. It can able to clean with the help of minimum number of labours. It should be able to clean 10 m2   in   5 minutes. . It should not exceed Rs.5000.
+Design a machine which is able to clean different types of wastes such as organic and plastics. Machine should able to clean up to the depth of 1 foot. It can able to clean with the help of minimum number of labours. It should be able to clean 10 m2   in   5 minutes. Machine should be made up of non toxic material. It should not exceed Rs.5000.
 
 ## 1.3 Identify functions
 1. Remove the plants floating on the water.
@@ -75,7 +75,7 @@ Design a machine which is able to clean different types of wastes such as organi
 3. Alert the user if there is problem in its operation.
 
 ### Problem definition version1.3
-Design	 a machine which can easily clean the lake by removing weed  from water. Machine should sense the obstacles  near by it, so that it can prevent the collision between machine and obstacles. . It is able to send signals if any fault in the machine.		
+Design	 a machine which can easily clean the lake by removing weed  from water. Machine should sense the obstacles  near by it, so that it can prevent the collision between machine and obstacles. Machine should able to clean different types of materials. Machine should able to clean up to depth of 1 foot. It can able to clean with minimum number of labours. It should be able to clean 10 m2 in 5 minutes. It should be made up of non toxic materials. It should not exceed Rs.50000  It is able to send signals if any fault in the machine.		
 
 
 
