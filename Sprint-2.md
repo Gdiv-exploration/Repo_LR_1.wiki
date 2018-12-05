@@ -14,6 +14,8 @@
 |10|Realy|---|---|2|---|
 |11|Battery|---|12 v|1|---|
 |12|Power bank|---|---|1|---|
+|13|Bluetooth|---|Range 5 to 10 m|1|---|
+
 
 ## #Flow chart
 
