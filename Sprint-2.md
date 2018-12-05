@@ -14,3 +14,7 @@
 |10|Realy|---|---|2|---|
 |11|Battery|---|12 v|1|---|
 |12|Power bank|---|---|1|---|
+
+## #Flow chart
+
+![](![sprint 2](https://user-images.githubusercontent.com/42742419/49538185-d558b480-f8f0-11e8-94d2-e64ade883e56.PNG))
