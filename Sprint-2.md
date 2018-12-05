@@ -1,0 +1,11 @@
+##BILL OF MATERIALS
+
+|SI.NO|PARTS NAME|MATERIALS USED|DESCRIPTION ABOUT PARTS|QUANTITY|FABRICATION|
+|-----|----------|--------------|-----------------------|--------|-----------|
+|01|Conveyar belt|Mesh|40 x 10 cm|1|---|
+|02|Wheel|---|---|2|---|
+|03|DC motor|---|3.5 rpm|1|---|
+|04|L clamp|---|2''|2|---|soldering|
+|05|Aluminum solid rod|---|15 cm|1|soldering|
+|06|Aluminum halo pipe|---|14 cm|2|soldering|
+|07|Bin|foam sheet|30 x 20 cm|1|---|
