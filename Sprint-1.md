@@ -6,3 +6,4 @@
 |02|Base 2|Acrylic sheet|40 x 35 cm|1|cutting|
 |03|DC motor|---|45 rpm|2|---|
 |04|Turbines|wheel,Acrylic sheet|42 x 18 cm|2|cutting|
+|05|Adapter|---|12 v|1|---|
