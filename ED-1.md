@@ -67,7 +67,7 @@ Design a machine which can collects the wastes like plastic , organic matter whi
 4. In 5min it should able to clean 10X10.
 							
 ### Problem definition version 1.2
-Design a machine which is able to clean different types of wastes such as organic and plastics. Machine should able to clean up to the depth of 1 foot. It can able to clean with the help of minimum number of labours. It should be able to clean 10X10  in   5 minutes. Machine should be made up of non toxic material. It should not exceed Rs.5000.
+Design a machine which is able to clean different types of wastes such as organic and plastics. Machine should able to collect the wastes which are floating on the surface of water. It can able to clean with the help of minimum number of labours. It should be able to clean 10X10  in   5 minutes. Machine should be made up of non toxic material. It should not exceed Rs.5000.
 
 ## 1.3 Identify functions
 1. Remove the plants floating on the water.
