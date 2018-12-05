@@ -9,3 +9,8 @@
 |05|Aluminum solid rod|---|15 cm|1|soldering|
 |06|Aluminum halo pipe|---|14 cm|2|soldering|
 |07|Bin|foam sheet|30 x 20 cm|1|---|
+|08|Bread board|---|---|1|---|
+|09|Aurdino uno|---|---|1|---|
+|10|Realy|---|---|2|---|
+|11|Battery|---|12 v|1|---|
+|12|Power bank|---|---|1|---|
