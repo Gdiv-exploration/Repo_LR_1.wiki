@@ -4,7 +4,7 @@
 
 |### Questions such as | This question helps the designer to|
 |------------------|------------------------------------|
-|1. How do you want machine to disposal the wastes|     |
+|1. How do you want machine to disposal the wastes?|     |
 |2.What kind of pollution in the lake should the machine clean?|
 |3. Do you want machine to send signals, if any fault?| Establish clients objectives|
 |4.Whether the machine should clean the lake daily or weekly or monthly?|
@@ -22,9 +22,9 @@
 |### Observation and from Lit. survey|Requirements|
 |--------------------------------|------------|
 |1.Based on the cost of other existing machines in the market| The machine cost should not exceed Rs.100000(The minimized model of machine's cost should not exceed Rs.5000)|
-|2.Machine should alert the user if any fault|Machine should added some sensors to detect the fault|
+|2.Machine should alert the user when collecting bin is full.|Machine should added some sensors to detect the level of waste.|
 |3.Machine should clean different types of wastes| Machine should be constructed in such a way that, it can able to collect different types of wastages|
-|4.Path of the machine is to be traced | Machine should contain GPS system in it|
+|4.Machine should be able stop whenever an obstacle come in front of it.  | Machine should contain ultrasonic sensor.|
 |5.It should not be harmful for the aquatic animals | Materials used should be non toxic and not much sharp ended tools|
 
 
@@ -35,7 +35,7 @@
 |1.|Machine should collect wastes like Plastic bottles, organic wastes .|
 |2.|It should be easy to operate.|
 |3.|Less human interference.(can be operated by minimum number of operators)|
-|4.|Machine should have GPS system in it , which can help to trace the machine.|
+|4.|Machine should have ultrasonic sensor , which can help to detect the obstacle.|
 |5.|It should easy to dispose the wastes.|
 
 ## 1.2 Prioritize the identified design objectives
@@ -61,7 +61,7 @@ Design a machine which can collects the wastes like plastic , organic matter whi
 
 
 ### 1.2 Identify constraints
-1. Machine should able to clean up to the depth of 1foot.
+1. Machine should able to clean wastes which are floating on the water surface.
  2. Work with the help of minimum number of labours.			    		
 3. Cost efficient
 4. In 5min it should able to clean 10m2.
