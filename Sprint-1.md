@@ -1,4 +1,3 @@
-![](https://user-images.githubusercontent.com/42727013/49561083-5e94d900-f93b-11e8-895c-836fcb17e040.png)
 
 
 ![](https://user-images.githubusercontent.com/42727013/49561029-1970a700-f93b-11e8-84e1-bcde2c3db1a4.png)
