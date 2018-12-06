@@ -18,13 +18,13 @@
 
 ##  2.1.1 List the tasks associated with each of the functions as indicated in the use case diagrams
 
-| Function 1|
+|## Function 1|
 |--------------|
 |1.Input data|
 |2.Collects data given by user|
 |3.Collects the wastage|
 
-|##Function 2|
+|## Function 2|
 |------------|
 |1.Sense the obstacles|
 |2.Alert the user|
