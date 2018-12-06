@@ -9,6 +9,10 @@
 ![](https://user-images.githubusercontent.com/42727013/49561554-e380f200-f93d-11e8-948f-009c87dc683c.png)
 
 
+## video
+
+https://youtu.be/sD9ZJ-f853Q
+
 
 ## BILL OF MATERIALS
 
